@@ -1,2 +1,8 @@
-pygame
-numpy
+# Ping Pong Game Dependencies
+# Updated: October 2025
+
+# Core game engine and graphics
+pygame>=2.5.0
+
+# Audio processing and sound generation  
+numpy>=1.24.0
